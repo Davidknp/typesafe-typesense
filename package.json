@@ -1,0 +1,34 @@
+{
+  "name": "typesafe-typesense",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "example:migrate": "tsx src/examples/migrate.ts",
+    "example:service": "tsx src/examples/service.ts",
+    "example:indexing": "tsx src/examples/indexing.ts",
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "typesense": "^2.0.3",
+    "zod": "^3.25.74"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
